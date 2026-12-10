@@ -3,6 +3,29 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## 2026-12-10
+
+### Changes
+
+---
+
+Packages with breaking changes:
+
+ - There are no breaking changes in this release.
+
+### Packages with other changes:
+
+ - [`envied` - `v1.3.11`](#envied---v1311)
+ - [`envied_generator` - `v1.3.11`](#enviedgenerator---v1311)
+
+#### `envied` - `v1.3.11`
+
+ - **CHORE**: allow `build` 5.x while retaining Dart 3.9 compatibility (#213)
+
+#### `envied_generator` - `v1.3.11`
+
+ - **CHORE**: allow `build` 5.x while retaining Dart 3.9 compatibility (#213)
+
 ## 2026-09-28
 
 ### Changes

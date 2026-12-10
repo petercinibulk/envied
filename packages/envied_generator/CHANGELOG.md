@@ -1,3 +1,7 @@
+## 1.3.11
+
+- **CHORE**: allow `build` 5.x while retaining Dart 3.9 compatibility (#213)
+
 ## 1.3.10
 
 - **FIX**: support Equatable 3 in `envied_generator` (#209, #210)
